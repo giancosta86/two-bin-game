@@ -1,9 +1,8 @@
 package info.gianlucacosta.twobingame.main
 
+import info.gianlucacosta.helios.fx.app.AppInfo
 import javafx.scene.layout.BorderPane
 import javafx.stage.Stage
-
-import info.gianlucacosta.helios.apps.AppInfo
 import info.gianlucacosta.helios.fx.scene.fxml.FxmlScene
 
 class MainScene(
