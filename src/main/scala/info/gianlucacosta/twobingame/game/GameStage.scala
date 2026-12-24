@@ -1,13 +1,13 @@
 package info.gianlucacosta.twobingame.game
 
 import javafx.scene.layout.BorderPane
-import info.gianlucacosta.helios.fx.Includes._
 import info.gianlucacosta.helios.fx.app.AppInfo
 import info.gianlucacosta.helios.fx.dialogs.InputDialogs
 import info.gianlucacosta.helios.fx.scene.fxml.FxmlScene
 import info.gianlucacosta.helios.fx.stage.StackedStage
 import info.gianlucacosta.twobinmanager.sdk.server.TwoBinManagerServer
 import info.gianlucacosta.twobinpack.core.ProblemBundle
+import info.gianlucacosta.helios.fx.stage.StageOps._
 import scalafx.Includes._
 import scalafx.stage.WindowEvent
 

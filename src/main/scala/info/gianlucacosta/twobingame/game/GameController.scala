@@ -8,8 +8,6 @@ import javafx.scene.Node
 import javafx.scene.control.ScrollPane.ScrollBarPolicy
 import javafx.stage.Stage
 
-import info.gianlucacosta.helios.Includes._
-import info.gianlucacosta.helios.fx.Includes._
 import info.gianlucacosta.helios.fx.dialogs.{Alerts, InputDialogs}
 import info.gianlucacosta.helios.fx.time.BasicClock
 import info.gianlucacosta.twobinmanager.sdk.server.TwoBinManagerServer
@@ -19,6 +17,8 @@ import info.gianlucacosta.twobinpack.io.csv.v2.SolutionCsvWriter2
 import info.gianlucacosta.twobinpack.rendering.frame.Frame
 import info.gianlucacosta.twobinpack.rendering.frame.axes.AxesPane
 import info.gianlucacosta.twobinpack.rendering.gallery.BlockGalleryPane
+import info.gianlucacosta.helios.time.DurationOps._
+import info.gianlucacosta.helios.fx.stage.FileChooserOps._
 
 import scalafx.Includes._
 import scalafx.beans.binding.Bindings

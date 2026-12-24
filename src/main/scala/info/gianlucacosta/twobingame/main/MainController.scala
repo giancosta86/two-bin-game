@@ -3,7 +3,6 @@ package info.gianlucacosta.twobingame.main
 import java.io.{BufferedReader, FileReader}
 import javafx.fxml.FXML
 import javafx.stage.Stage
-import info.gianlucacosta.helios.fx.Includes._
 import info.gianlucacosta.helios.fx.app.AppInfo
 import info.gianlucacosta.helios.fx.dialogs.about.AboutBox
 import info.gianlucacosta.helios.fx.dialogs.{Alerts, InputDialogs}
@@ -14,6 +13,7 @@ import info.gianlucacosta.twobinmanager.sdk.server.TwoBinManagerServer
 import info.gianlucacosta.twobinpack.core.ProblemBundle
 import info.gianlucacosta.twobinpack.io.FileExtensions
 import info.gianlucacosta.twobinpack.io.bundle.ProblemBundleReader
+import info.gianlucacosta.helios.fx.stage.FileChooserOps._
 import scalafx.Includes._
 import scalafx.scene.control.Alert.AlertType
 import scalafx.stage.FileChooser
