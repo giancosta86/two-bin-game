@@ -333,7 +333,11 @@ private class GameController {
     if (solutionsFile != null) {
       try {
         val solutionsWriter =
-          new SolutionCsvWriter2(new FileWriter(solutionsFile))
+          new SolutionCsvWriter2(
+            new FileWriter(
+              solutionsFile.toFile
+            )
+          )
 
         try {
           solutions.foreach(solutionsWriter.writeSolution)

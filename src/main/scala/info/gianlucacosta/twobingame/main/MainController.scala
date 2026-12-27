@@ -57,7 +57,13 @@ class MainController {
     if (problemBundleFile != null) {
       try {
         val problemBundleReader =
-          new ProblemBundleReader(new BufferedReader(new FileReader(problemBundleFile)))
+          new ProblemBundleReader(
+            new BufferedReader(
+              new FileReader(
+                problemBundleFile.toFile
+              )
+            )
+          )
 
         try {
           val problemBundle: ProblemBundle =
