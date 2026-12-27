@@ -5,16 +5,18 @@
 
     <parent>
         <groupId>info.gianlucacosta.aurora</groupId>
-        <artifactId>scala-base</artifactId>
+        <artifactId>scala-base-giancosta86</artifactId>
         <version>10.0.0-SNAPSHOT</version>
     </parent>
 
     <groupId>info.gianlucacosta.twobinpack</groupId>
-    <artifactId>twobingame</artifactId>
+    <artifactId>two-bin-game</artifactId>
     <version>4.0.0-SNAPSHOT</version>
     <packaging>jar</packaging>
 
     <description>Game application for two-dimensional packing</description>
+
+    <inceptionYear>2016</inceptionYear>
 
     <properties>
         <mainClass>info.gianlucacosta.twobingame.App</mainClass>
@@ -26,12 +28,14 @@
         <copyrightHolder>Gianluca Costa</copyrightHolder>
         <license>MIT</license>
         <website>https://github.com/giancosta86/two-bin-game</website>
+
+        <github.project>two-bin-game</github.project>
     </properties>
 
     <dependencies>
         <dependency>
             <groupId>info.gianlucacosta.twobinpack</groupId>
-            <artifactId>twobinmanager-sdk</artifactId>
+            <artifactId>two-bin-manager-sdk</artifactId>
             <version>4.0.0-SNAPSHOT</version>
         </dependency>
     </dependencies>
